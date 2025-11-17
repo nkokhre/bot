@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/9i97d3vW)
 **Inspired by the work** of [YSDA](https://gitlab.manytask.org/python/public-2023-fall/-/raw/main/13.3.HW3/tasks/cinemabot/README.md), whose original assignment served as a foundation for this one.
 
 ## Cinema Bot
